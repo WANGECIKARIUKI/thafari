@@ -245,6 +245,26 @@ class Config:
         f"{DB_HOST}:{DB_PORT}/{DB_NAME}"
     )
 
+    # Optional CA certificate path for TLS database connections.
+    # Set DB_SSL_CA in production (for example, on Render) to
+    # the mounted path of the TiDB CA certificate.
+    # When DB_SSL_CA is not set, local MySQL keeps its existing
+    # connection behavior.
+    DB_SSL_CA = os.getenv("DB_SSL_CA")
+
+    # Pass the CA certificate to PyMySQL when configured.
+    SQLALCHEMY_ENGINE_OPTIONS = (
+        {
+            "connect_args": {
+                "ssl": {
+                    "ca": DB_SSL_CA
+                }
+            }
+        }
+        if DB_SSL_CA
+        else {}
+    )
+
     # Disable SQLAlchemy modification tracking.
     # This reduces unnecessary overhead and improves performance.
     SQLALCHEMY_TRACK_MODIFICATIONS = False
