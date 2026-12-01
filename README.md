@@ -1,325 +1,619 @@
+
 # Thafari 🦁🌍
 
-## Discover Africa. Experience the Journey.
+### Discover Africa. Experience the Journey.
 
-Thafari is a modern travel and safari booking platform designed to make it easier for travellers to discover tours, plan trips, make bookings, make payments, and communicate with tour operators.
+A full-stack safari and travel booking platform connecting travellers, tour operators, and administrators through a complete travel booking and management experience.
 
-It also gives tour operators and administrators tools to manage tours, bookings, payments, customers, and day-to-day travel operations from one platform.
+🌐 **Live Website:** https://thafari.vercel.app/
 
 ---
 
-## What is Thafari?
+## Overview
 
-Thafari connects **travellers, tour operators, and administrators** in one travel platform.
+Thafari is a full-stack travel and safari booking platform designed to simplify the journey of discovering tours, planning trips, making reservations, managing payments, and communicating with tour operators.
 
-### Travellers can
+The platform brings travellers, tour operators, and administrators into one system, with separate experiences and tools designed around their needs.
 
-- Create an account
-- Browse available tours and safaris
-- View detailed tour information
-- View departure information
-- Make bookings
-- Make payments
-- Receive booking and payment notifications
-- Communicate with tour operators
-- Request cancellations where applicable
-- Track booking updates
+Travellers can explore safari experiences, view tour details, book departures, make payments, receive updates, and communicate with tour operators.
 
-### Tour operators can
+Tour operators can manage tours, departures, itineraries, accommodation information, FAQs, and customer bookings.
+
+Administrators have tools for managing users, platform activity, payments, cancellations, refunds, services, and business performance.
+
+## Live Demo
+
+**[Visit Thafari](https://thafari.vercel.app/)**
+
+---
+
+## Features
+
+### 🌍 Tour Discovery
+
+- Browse available safari and tour experiences
+- View tour details and destinations
+- Explore tour images and descriptions
+- View tour pricing and duration
+- Explore itineraries
+- View accommodation information
+- Read tour FAQs
+- Discover available departures
+
+### 📅 Booking Management
+
+- Create bookings for available departures
+- Select the number of travellers
+- Calculate booking totals
+- Track booking status
+- View booking details
+- Receive booking notifications
+- Automatic expiry of pending bookings
+- Automatic completion of confirmed bookings after the departure has ended
+- Cancellation request workflows
+
+### 💳 Payment Management
+
+Thafari includes payment workflows connected to the booking lifecycle.
+
+Features include:
+
+- Online payment processing through Pesapal
+- Direct payment submission
+- Configurable M-Pesa payment details
+- M-Pesa Paybill or Till configuration
+- Airtel Money payment configuration
+- Bank transfer payment option
+- Direct payment transaction reference submission
+- Manual verification of direct payments
+- Payment status tracking
+- Payment history
+- Payment confirmation notifications
+- Refund management workflows
+
+Payment methods and business payment instructions can be configured through the administration interface.
+
+### 👥 User Authentication & Roles
+
+Thafari supports different user roles:
+
+- **Customer**
+- **Tour Operator**
+- **Administrator**
+
+Authentication features include:
+
+- User registration
+- Login and logout
+- Password reset workflow
+- JWT-based authentication
+- HttpOnly authentication cookies
+- Refresh-token handling
+- CSRF protection
+- Role-based access control
+- Restricted routes and access checks
+
+### 🧭 Tour Operator Dashboard
+
+Tour operators can manage their own travel offerings and related operations.
+
+Features include:
 
 - Create and manage tours
-- Add tour information and images
-- Manage itineraries
-- Add accommodation information
-- Add frequently asked questions for their tours
+- Update tour details
+- Manage tour images
 - Manage departures
+- Manage tour itineraries
+- Add accommodation information
+- Manage tour FAQs
 - View and manage customer bookings
+- Review relevant payment activity
 - Communicate with customers
-- Review relevant payment and booking activity
 
-### Administrators can
+### 🛠️ Administration Dashboard
 
-- Manage users and user roles
-- Manage tours
-- Monitor bookings
-- Review direct payments
-- Manage cancellation and refund processes
-- View business intelligence and performance information
-- Manage the wider operation of the platform
-- Communicate with users when needed
+Administrators have access to platform management functionality.
 
----
+Features include:
 
-## The Main Goal
-
-The goal of Thafari is to bring the important parts of a safari and tour booking journey into one place.
-
-Travellers can discover tours, view information, make bookings, make payments, communicate with operators, and receive updates through the same platform.
-
-Tour operators get tools for managing their tours and interacting with customers.
-
-Administrators get tools for overseeing the platform and its operations.
-
----
-
-## How a Traveller Uses Thafari
-
-### 1. Discover
-
-The traveller explores available tours and safari experiences.
-
-### 2. Explore a Tour
-
-A tour page can include:
-
-- Destination
-- Tour description
-- Price
-- Departure information
-- Itinerary
-- Accommodation
-- Frequently asked questions
-- Images
-
-### 3. Book
-
-The traveller selects the relevant departure and number of people and creates a booking.
-
-### 4. Pay
-
-The traveller proceeds through the available payment process.
-
-Thafari supports payment workflows including direct payment verification and online payment processing.
-
-### 5. Receive Updates
-
-The traveller receives notifications about important booking and payment events.
-
-### 6. Communicate
-
-The traveller can communicate with the relevant tour operator through the in-app messaging system.
-
-### 7. Manage the Booking
-
-Depending on the booking status and applicable process, the traveller can view updates and request cancellation or support.
-
----
-
-## Tour Operator Experience
-
-Tour operators have their own workspace within Thafari.
-
-They can manage information that travellers see about their tours, including:
-
-- Tour name
-- Destination
-- Price
-- Departure information
-- Cover image
-- Gallery images
-- Itinerary
-- Accommodation
-- Frequently asked questions
-
-They can also manage customer-related activities connected to their tours.
-
----
-
-## Administration
-
-Thafari includes an administration area for managing the platform.
-
-Administrators can work with:
-
-- Users
-- Customer accounts
-- Tour operators
-- Tours
-- Bookings
-- Payments
-- Cancellations
-- Refunds
+- User management
+- User role management
+- Tour management
+- Booking management
+- Payment management
+- Direct payment verification
+- Cancellation request management
+- Refund monitoring
+- Service management
+- Contact information management
+- Review management
+- Guest inquiry management
+- Payment settings
 - Notifications
-- Messages
-- Business intelligence
+- Messaging
+- Business Intelligence
 
-Administrators can also change a user's role between **Customer** and **Tour Operator** where appropriate.
+### 📊 Business Intelligence
 
----
+The platform includes a Business Intelligence dashboard designed to provide operational and business insights.
 
-## Payments
+Areas include:
 
-Thafari includes payment workflows connected to the booking process.
+- Revenue monitoring
+- Booking performance
+- Customer information
+- Tour performance
+- Business targets
+- Operational metrics
 
-Payment activity can be associated with bookings so the platform can track the relationship between:
+### 🔔 Notifications
 
-**Customer → Booking → Payment**
+An in-app notification system keeps users informed about important platform activity.
 
-Direct payments can be reviewed by authorized staff before a booking is confirmed.
-
-The platform also supports an online payment workflow.
-
----
-
-## Booking Statuses
-
-Bookings can move through different stages:
-
-### Pending
-
-The booking has been created but has not yet been fully confirmed.
-
-### Confirmed
-
-The booking has successfully been confirmed.
-
-### Cancelled
-
-The booking has been cancelled.
-
-### Expired
-
-The booking was not confirmed within the required period and has expired.
-
-### Completed
-
-The trip or booking has been completed.
-
----
-
-## Notifications
-
-Thafari includes an in-app notification system for important events such as:
+Notifications can relate to:
 
 - Booking updates
 - Payment updates
-- Refunds
+- Refund activity
 - Messages
 - Departures
+- Other relevant platform events
 
-Users can open relevant notifications and, where applicable, go directly to the related part of the platform.
+Notifications can include links to related areas of the application.
 
----
+### 💬 Real-Time Messaging
 
-## Messaging
+Thafari includes an in-app messaging system for communication between customers and tour operators.
 
-Thafari includes an in-app chat system that allows customers and tour operators to communicate.
+Features include:
 
-The messaging system is designed around the relationship between a customer and a tour operator rather than creating a separate conversation for every booking.
+- Conversations between customers and tour operators
+- Message history
+- Conversation management
+- Real-time communication using Socket.IO
+- Conversation relationships based on customers and tour operators
 
----
+### 🤖 Ask Thafari
 
-## Business Intelligence
+Thafari includes a public AI-powered chatbot designed to help visitors explore travel information.
 
-Thafari includes a Business Intelligence area for administrators.
+The chatbot can assist with questions related to public platform information, including:
 
-It provides information about areas such as:
+- Tours
+- Destinations
+- Departures
+- Services
+- Contact information
+- Payment information
+- Tour FAQs
 
-- Revenue
-- Customers
-- Bookings
-- Tour performance
-- Business targets
-- Operational activity
+The chatbot is designed to use public platform information rather than private customer records.
 
-The purpose is to turn platform activity into information that can support business monitoring and decision-making.
+### 📩 Guest Inquiries & Contact
+
+Visitors can submit inquiries without necessarily completing the booking process.
+
+The platform also includes contact information management and inquiry handling tools.
+
+### ⭐ Reviews
+
+Thafari includes a review system for collecting and managing customer feedback.
+
+Administrators can review and manage submitted reviews through the platform.
+
+### 📱 Responsive Design
+
+The interface is designed to work across different screen sizes, including:
+
+- Desktop
+- Tablet
+- Mobile
+
+The application uses responsive layouts and consistent styling to support a user-friendly experience across devices.
 
 ---
 
 ## User Roles
 
-### Customer
-
-A traveller who uses Thafari to discover tours, make bookings, make payments, and communicate with tour operators.
-
-### Tour Operator
-
-A person or business responsible for providing and managing tours on the platform.
-
-### Administrator
-
-A platform administrator responsible for managing users, tours, bookings, payments, and other administrative activities.
+| Role | Description |
+|---|---|
+| Customer | Discovers tours, makes bookings and payments, receives notifications, and communicates with tour operators. |
+| Tour Operator | Manages tours, departures, itineraries, accommodation, FAQs, bookings, and customer communication. |
+| Administrator | Manages users, tours, bookings, payments, refunds, cancellations, services, reviews, inquiries, and platform operations. |
 
 ---
 
-## Technology
+## Booking Lifecycle
 
-Thafari is a full-stack web application.
+A typical booking journey follows this flow:
+
+1. A traveller discovers a tour.
+2. The traveller explores tour details and available departures.
+3. The traveller selects a departure and number of travellers.
+4. A booking is created.
+5. The traveller proceeds with payment.
+6. Payment is processed or submitted for verification.
+7. The booking is confirmed once the applicable confirmation process is completed.
+8. The traveller receives updates.
+9. The traveller can communicate with the tour operator.
+10. The booking can be cancelled through the applicable cancellation workflow.
+11. Completed bookings are updated after the departure has ended.
+
+### Booking statuses
+
+- `pending`
+- `confirmed`
+- `cancelled`
+- `expired`
+- `completed`
+
+---
+
+## Technology Stack
 
 ### Frontend
 
 - React
+- JavaScript
 - Vite
 - React Router
-- JavaScript
+- Axios
+- Socket.IO Client
 - CSS
 
 ### Backend
 
 - Python
 - Flask
-- Flask extensions for authentication, database management, email, and real-time communication
+- Flask-SQLAlchemy
+- SQLAlchemy
+- Flask-Migrate
+- Flask-JWT-Extended
+- Flask-Bcrypt
+- Flask-Mail
+- Flask-SocketIO
+- Flask-CORS
+- Flask-Limiter
 
 ### Database
 
 - MySQL
-- SQLAlchemy
 
-### Authentication
+### Real-Time Communication
 
-Thafari uses token-based authentication and role-based access controls to determine what different users can access.
+- Socket.IO
+- Flask-SocketIO
+
+### Authentication & Security
+
+- JWT authentication
+- HttpOnly cookies
+- CSRF protection
+- Role-based access control
+- Password hashing
+- Rate limiting
+
+### Integrations
+
+- Pesapal payment processing
+- WhatsApp Cloud API
+- OpenAI API for the AI chatbot
+- Email services
+
+### Development Tools
+
+- Git
+- GitHub
+- VS Code
+- Postman
+
+### Deployment
+
+- Frontend: Vercel
+- Backend: Render
+- Database: MySQL
 
 ---
 
-## User Experience
+## Project Structure
 
-The platform has been designed with a focus on:
+```text
+thafari/
+│
+├── backend/
+│   ├── app.py
+│   ├── run.py
+│   ├── config/
+│   ├── decorators/
+│   ├── models/
+│   ├── routes/
+│   ├── services/
+│   ├── sockets/
+│   ├── migrations/
+│   ├── utils/
+│   └── requirements.txt
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── context/
+│   │   ├── layouts/
+│   │   ├── pages/
+│   │   ├── routes/
+│   │   ├── services/
+│   │   ├── styles/
+│   │   └── utils/
+│   ├── package.json
+│   └── vite.config.js
+│
+└── README.md
+```
 
-- Clear navigation
-- Responsive layouts
-- Consistent image presentation
-- Simple booking flows
-- Clear status information
-- Straightforward actions
-- Mobile-friendly interfaces
-- Separate experiences for customers, tour operators, and administrators
+---
 
-Thafari also uses a shared image styling system so that tour images added by administrators or tour operators maintain a consistent appearance throughout the platform.
+## Running Locally
+
+### Prerequisites
+
+Before running Thafari locally, make sure you have:
+
+- Python
+- Node.js
+- npm
+- MySQL
+- Git
+
+---
+
+## 1. Clone the Repository
+
+```bash
+git clone https://github.com/WANGECIKARIUKI/thafari.git
+```
+
+Navigate into the project:
+
+```bash
+cd thafari
+```
+
+---
+
+## 2. Backend Setup
+
+Navigate to the backend:
+
+```bash
+cd backend
+```
+
+### Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+Activate it on Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+Activate it on macOS/Linux:
+
+```bash
+source venv/bin/activate
+```
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Environment Variables
+
+Create a `.env` file inside the `backend` directory.
+
+Configure the required environment variables for:
+
+- Flask security keys
+- JWT configuration
+- Database connection
+- Email configuration
+- Payment provider configuration
+- OpenAI configuration
+- WhatsApp configuration
+- Frontend URL
+- Rate-limit storage
+
+**Never commit your `.env` file or expose secret credentials publicly.**
+
+### Database Setup
+
+Create a MySQL database for your local development environment.
+
+Configure the database connection variables in your backend environment.
+
+Run database migrations:
+
+```bash
+flask --app app db upgrade
+```
+
+### Start the Backend
+
+From the backend directory:
+
+```bash
+python run.py
+```
+
+The backend will start using the Flask-SocketIO server configuration.
+
+---
+
+## 3. Frontend Setup
+
+Open another terminal and navigate to the frontend:
+
+```bash
+cd frontend
+```
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+### Configure the Frontend Environment
+
+Create a `.env` file inside the frontend directory.
+
+Configure the frontend API URL:
+
+```env
+VITE_API_URL=http://localhost:5000/api
+```
+
+Use the correct backend URL for your local environment.
+
+### Start the Development Server
+
+```bash
+npm run dev
+```
+
+Open the development URL provided by Vite in your browser.
+
+---
+
+## Frontend Commands
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Build the production application:
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+Run ESLint:
+
+```bash
+npm run lint
+```
+
+---
+
+## Database Migrations
+
+Thafari uses Flask-Migrate and Alembic to manage database schema changes.
+
+Apply existing migrations:
+
+```bash
+flask --app app db upgrade
+```
+
+Create a migration after model changes:
+
+```bash
+flask --app app db migrate -m "Describe the database change"
+```
+
+Apply the new migration:
+
+```bash
+flask --app app db upgrade
+```
+
+---
+
+## Screenshots
+
+Screenshots of the main application experiences will be added here.
+
+<!-- Add screenshots of the homepage, tours, booking flow, dashboards, and messaging here -->
+
+---
+
+## Security Considerations
+
+Thafari includes security-oriented implementation features such as:
+
+- Password hashing
+- JWT authentication
+- HttpOnly cookies
+- CSRF protection
+- Role-based access control
+- Rate limiting
+- Restricted administrative routes
+- Protected backend endpoints
+- Environment-based configuration
+
+Production deployment requires appropriate environment configuration, secure HTTPS settings, credential management, database security, and provider configuration.
 
 ---
 
 ## Project Status
 
-The main functionality of Thafari has been implemented and tested.
+**Full-Stack Application — Core Features Implemented**
 
-The application currently includes:
+Thafari has implemented the core travel booking and management workflows, including:
 
-- Authentication
+- Authentication and authorization
 - User roles
+- Tour discovery
 - Tour management
 - Departures
-- Bookings
-- Payments
+- Booking management
+- Payment workflows
 - Direct payment verification
-- Automatic booking expiry
-- Cancellations
+- Booking expiry
+- Cancellation requests
 - Refund workflows
 - Notifications
-- In-app messaging
-- Business intelligence
+- Real-time messaging
+- Business Intelligence
 - User management
-- Tour packages
-- Itineraries
+- Guest inquiries
+- Reviews
+- Services management
+- Contact management
+- Tour itineraries
 - Accommodation information
 - Tour FAQs
-- Public tour pages
-- Responsive UI
-- Image management
-- Profile management
-- About Us
-- General FAQs
+- Public AI chatbot
+- Responsive user interfaces
 
-The next stage is preparing the application for production deployment.
+Further development and production-readiness improvements remain part of the project's ongoing evolution.
+
+---
+
+## Future Development
+
+Potential future improvements include:
+
+- Additional automated testing
+- Further production hardening
+- Improved monitoring and logging
+- Expanded analytics
+- Further performance optimization
+- Additional integrations
+- Continued UX improvements
 
 ---
 
@@ -327,8 +621,10 @@ The next stage is preparing the application for production deployment.
 
 Thafari is being developed as more than a simple booking website.
 
-The long-term vision is to create a platform that makes discovering, planning, and experiencing travel easier while giving tour operators the tools they need to manage their businesses and connect with travellers.
+The long-term vision is to make discovering, planning, and experiencing travel easier while giving tour operators the tools they need to manage their businesses and connect with travellers.
 
-# Thafari
+---
 
-**Discover Africa. Experience the Journey.** 🦁🌍
+<p align="center">
+  <strong>Thafari — Discover Africa. Experience the Journey. 🦁🌍</strong>
+</p>
